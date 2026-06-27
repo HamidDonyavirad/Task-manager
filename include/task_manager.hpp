@@ -7,6 +7,7 @@ class TaskManager{
         void add_task(const Task& task);
 
         void show_task() const;
+        const std::vector<Task>& getTasks() const;
 
     private:
         std::vector<Task> tasks;    

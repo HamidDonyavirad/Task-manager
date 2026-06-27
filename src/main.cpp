@@ -1,4 +1,5 @@
 #include "task_manager.hpp"
+#include "storage.hpp"
 
 int main(){
     TaskManager manager;
@@ -7,6 +8,11 @@ int main(){
     manager.add_task(Task("Learn C"));
 
     manager.show_task();
+
+    Storage::save(
+        manager.getTasks(),
+        "data/tasks.txt"
+    );
 
     return 0;
 

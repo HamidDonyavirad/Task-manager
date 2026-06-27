@@ -10,3 +10,7 @@ void TaskManager::show_task() const{
         std::cout<<"- "<<task.getline()<<std::endl;
     }
 }
+
+const std::vector<Task>& TaskManager::getTasks() const {
+    return tasks;
+}
