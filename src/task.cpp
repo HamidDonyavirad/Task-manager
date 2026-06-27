@@ -1,7 +1,7 @@
 #include "task.hpp"
 
-Task::Task(const std::string& title)
-    : title(title)
+Task::Task(const std::string& title) //constructor
+    : title(title) //initializer list
 {
 
 }   
