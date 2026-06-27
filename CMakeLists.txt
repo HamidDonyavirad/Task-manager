@@ -3,8 +3,8 @@ project(TaskManager)
 set(CMAKE_CXX_STANDARD 20)
 
 add_library(core
-    src/Task.cpp
-    src/TaskManager.cpp
+    src/task.cpp
+    src/task_manager.cpp
 )
 
 target_include_directories(core PUBLIC include)
